@@ -1,0 +1,8 @@
+removed,balanced_accuracy,priority6_recall,change
+nothing,0.9168,0.8155,0.0
+calendar,0.9132,0.7896,-0.0036
+activity,0.9144,0.8026,-0.0024
+followup,0.9159,0.8123,-0.0008
+entry,0.9075,0.7605,-0.0093
+sites,0.9138,0.7929,-0.003
+followup + activity,0.8852,0.6117,-0.0316

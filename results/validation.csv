@@ -1,0 +1,9 @@
+period,model,balanced_accuracy
+2024,"LightGBM, most likely priority",0.8187
+2024,call code only,0.8415
+2024,one model for all seven,0.9086
+2024,six-way + priority 6 detector,0.9178
+Jul-Dec 2024,"LightGBM, most likely priority",0.8241
+Jul-Dec 2024,call code only,0.8445
+Jul-Dec 2024,one model for all seven,0.9177
+Jul-Dec 2024,six-way + priority 6 detector,0.9233
